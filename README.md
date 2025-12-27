@@ -1,0 +1,2 @@
+# AYBARSIN-DEPOSU
+Nebiliyim
